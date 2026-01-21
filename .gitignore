@@ -1,0 +1,68 @@
+# =====================
+# Global
+# =====================
+.env
+.env.*
+!.env.example
+
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# =====================
+# Python (FastAPI)
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.venv/
+venv/
+env/
+
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+ruff_cache/
+
+# =====================
+# Node / Frontend
+# =====================
+node_modules/
+dist/
+build/
+.vite/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =====================
+# Vite / React env
+# =====================
+frontend/.env
+frontend/.env.*
+
+# =====================
+# n8n
+# =====================
+.n8n/
+n8n-data/
+
+# =====================
+# Supabase
+# =====================
+supabase/.temp/
+supabase/.env
+
+# =====================
+# IDEs
+# =====================
+.vscode/
+.idea/
+*.swp
