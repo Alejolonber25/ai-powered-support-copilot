@@ -2,19 +2,44 @@
 
 **URL:** https://ai-powered-support-copilot.onrender.com
 
-### API Endpoints
+## Setup & Run
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+````
+
+Configure environment variables by creating a `.env` file
+
+```env
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_KEY=your_supabase_service_or_anon_key
+LLM_MODEL=gemini-3-flash-preview
+GOOGLE_API_KEY=your_google_api_key
+```
+
+Then run the service with:
+
+```bash
+uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 --app-dir  # python-api
+```
+
+## API Endpoints
 
 #### `GET /health`
+
 Health check endpoint used by the deployment platform to verify that the
-service is running correctly.  
+service is running correctly.
 Returns a simple status response and does not depend on external services.
 
 **Response example:**
+
 ```json
 {
   "status": "ok"
 }
-````
+```
 
 ---
 
@@ -33,7 +58,7 @@ The endpoint:
 
 ```json
 {
-  "ticket_id": "uuid-string",
+  "id": "uuid-string",
   "description": "The application crashes when I try to upload a file."
 }
 ```
@@ -47,3 +72,4 @@ The endpoint:
   "processed": true
 }
 ```
+
