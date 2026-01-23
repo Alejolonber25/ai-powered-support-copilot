@@ -6,10 +6,10 @@
       "type": "n8n-nodes-base.manualTrigger",
       "typeVersion": 1,
       "position": [
-        0,
-        0
+        -832,
+        96
       ],
-      "id": "0a25fc09-d166-47f0-bec7-716c971daac4",
+      "id": "900f9c56-68ac-4b22-bbc1-14c8a5fa52e5",
       "name": "When clicking ‘Execute workflow’"
     },
     {
@@ -22,10 +22,10 @@
       "type": "n8n-nodes-base.webhook",
       "typeVersion": 2.1,
       "position": [
-        208,
-        0
+        -624,
+        96
       ],
-      "id": "94856d16-27d8-4324-a1fb-f5807391116f",
+      "id": "9dc934dd-ec7a-4fb1-b0a7-d9141f357c86",
       "name": "Webhook",
       "webhookId": "a24df4e4-43a9-4f66-a032-f70a7b0976a6"
     },
@@ -35,16 +35,16 @@
         "url": "https://ai-powered-support-copilot.onrender.com/process-ticket",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={\n  \"id\": \"{{ $json.body.id }}\",\n  \"description\": \"{{ $json.body.description }}\"\n}",
+        "jsonBody": "={\n  \"id\": \"{{ $json.body.record.id }}\",\n  \"description\": \"{{ $json.body.record.description }}\"\n}",
         "options": {}
       },
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.3,
       "position": [
-        416,
-        0
+        -416,
+        96
       ],
-      "id": "beab0f33-9592-4289-b808-806beefe995a",
+      "id": "1680d197-9f64-46f5-a865-00bcb7f13a04",
       "name": "HTTP Request"
     },
     {
@@ -75,10 +75,10 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.3,
       "position": [
-        624,
-        0
+        -208,
+        96
       ],
-      "id": "b42a1823-53b1-4892-bf02-31d61e485519",
+      "id": "abf73514-b427-468d-9e19-643a232d1b22",
       "name": "If"
     },
     {
@@ -98,10 +98,10 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
-        832,
-        -96
+        0,
+        0
       ],
-      "id": "4b2dd639-89e0-45f6-82f6-337da291a649",
+      "id": "82d0dab2-add4-4ae2-b6f8-da18aab1e668",
       "name": "Edit Fields"
     },
     {
@@ -113,10 +113,10 @@
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.5,
       "position": [
-        1040,
-        -96
+        208,
+        0
       ],
-      "id": "e292b81e-edef-4287-be50-6693db6be5bf",
+      "id": "5c9b7d5f-4b57-4da4-b3ca-cd7b9741c335",
       "name": "Respond to Webhook"
     },
     {
@@ -128,20 +128,15 @@
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.5,
       "position": [
-        832,
-        96
+        0,
+        192
       ],
-      "id": "93b1d885-c978-4c6e-8747-d0924a8b6769",
+      "id": "9b2b4746-eead-476e-9f7c-9bf3f5df2dce",
       "name": "Respond to Webhook1"
     }
   ],
   "pinData": {},
   "connections": {
-    "When clicking ‘Execute workflow’": {
-      "main": [
-        []
-      ]
-    },
     "Webhook": {
       "main": [
         [
@@ -194,15 +189,17 @@
       ]
     }
   },
-  "active": false,
+  "active": true,
   "settings": {
     "executionOrder": "v1",
-    "availableInMCP": false
+    "availableInMCP": false,
+    "timeSavedMode": "fixed",
+    "callerPolicy": "workflowsFromSameOwner"
   },
-  "versionId": "8d303a18-6adf-4ff8-8eaa-56e85927bf91",
+  "versionId": "94f0cfad-b67a-4636-b7bc-f949455d312c",
   "meta": {
-    "instanceId": "e7a99fcb27a2d0317c2114c9d3a4b5406fbc6402cc967aa17f3e5a08b080c801"
+    "instanceId": "0ec8ed82469efb4c0e7d0421ce513d016fbbef420cc0b1f235ff0b3a78de6562"
   },
-  "id": "qTJE2pa9fUqyzpSMajSAB",
+  "id": "zIRfcPYZcyp2Y1JCQTWYS",
   "tags": []
 }
